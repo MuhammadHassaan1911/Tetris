@@ -104,6 +104,6 @@ Variables and data types, conditionals (`if`/`else`, `switch`), loops, functions
 | Abdullah Qureshi | Score, line completion multiplier, score multiplier, time lag decrease, time spent, high score, leaderboard, shop menu, buy block |
 | Muhammad Saad Siddiqui | Next block, current highest line, danger highlight, pause menu, game over screen, joker, fire streak, sound effects |
 
-- Muhammad Hassaan: [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME)
+- Muhammad Hassaan: [GitHub](https://github.com/MuhammadHassaan1911) | [LinkedIn](https://www.linkedin.com/in/muhammad-hassaan-8b864737a/)
 - Abdullah Qureshi: [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME)
 - Muhammad Saad Siddiqui: [GitHub](https://github.com/UnknownKjiba) | [LinkedIn](https://www.linkedin.com/in/saad-siddiqui-440235311)
