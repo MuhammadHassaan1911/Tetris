@@ -1,0 +1,12 @@
+leaderboard.txt
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+build/
+Debug/
+Release/
+x64/
+.vs/
+.vscode/
