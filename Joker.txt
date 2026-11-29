@@ -1,0 +1,28 @@
+# ---- buying a block ----
+BUY_BLOCK|Skill issue?
+BUY_BLOCK|Capitalism, am I right?
+
+# ---- buying a bomb ----
+BUY_BOMB|Should that be legal?
+BUY_BOMB|Big Skill issue?
+BUY_BOMB|*Added to watchlist*
+
+# ---- placing a bomb ----
+PLACE_BOMB|Reports of domestic terrorism...
+PLACE_BOMB|Boom! You looking for this?
+PLACE_BOMB|Possible ties to Al-Qaeda?
+
+# ---- can't afford something in the shop ----
+NOT_ENOUGH|We don't cater to the poor.
+NOT_ENOUGH|Come back when you're rich.
+NOT_ENOUGH|This item is for customers with points. You are a customer with hopes.
+NOT_ENOUGH|Only Hijiazi wouldn't have the money...
+
+# ---- stack getting too high ----
+DANGER|Did you notice the stack reaching the top? You're supposed to fix that.
+DANGER|You're very close to 9/11...
+
+# ---- new high score ----
+NEW_RECORD|New record! Your parents must be so proud of you!
+NEW_RECORD|New record! This is exactly how you get bihh.
+NEW_RECORD|New record! How about you go touch some grass now?
