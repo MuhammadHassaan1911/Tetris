@@ -106,4 +106,4 @@ Variables and data types, conditionals (`if`/`else`, `switch`), loops, functions
 
 - Muhammad Hassaan: [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME)
 - Abdullah Qureshi: [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME)
-- Muhammad Saad Siddiqui: [GitHub](https://github.com/USERNAME) | [LinkedIn](https://www.linkedin.com/in/USERNAME)
+- Muhammad Saad Siddiqui: [GitHub](https://github.com/UnknownKjiba) | [LinkedIn](https://www.linkedin.com/in/saad-siddiqui-440235311)
